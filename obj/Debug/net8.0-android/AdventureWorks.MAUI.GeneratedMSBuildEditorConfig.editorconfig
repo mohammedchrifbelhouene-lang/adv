@@ -1,0 +1,103 @@
+is_global = true
+build_property.EnableAotAnalyzer = 
+build_property.EnableSingleFileAnalyzer = true
+build_property.EnableTrimAnalyzer = false
+build_property.IncludeAllContentForSelfExtract = 
+build_property.TargetFramework = net8.0-android
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = false
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = AdventureWorks.MAUI
+build_property.ProjectDir = C:\Users\moham\source\repos\AdventureWorks.MAUI\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.EffectiveAnalysisLevelStyle = 8.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/Users/moham/source/repos/AdventureWorks.MAUI/App.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = AdventureWorks.MAUI.App.xaml
+build_metadata.AdditionalFiles.TargetPath = App.xaml
+build_metadata.AdditionalFiles.RelativePath = App.xaml
+
+[C:/Users/moham/source/repos/AdventureWorks.MAUI/AppShell.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = AdventureWorks.MAUI.AppShell.xaml
+build_metadata.AdditionalFiles.TargetPath = AppShell.xaml
+build_metadata.AdditionalFiles.RelativePath = AppShell.xaml
+
+[C:/Users/moham/source/repos/AdventureWorks.MAUI/MainPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = AdventureWorks.MAUI.MainPage.xaml
+build_metadata.AdditionalFiles.TargetPath = MainPage.xaml
+build_metadata.AdditionalFiles.RelativePath = MainPage.xaml
+
+[C:/Users/moham/source/repos/AdventureWorks.MAUI/Resources/Styles/AppStyles.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = AdventureWorks.MAUI.Resources.Styles.AppStyles.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources\Styles\AppStyles.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources\Styles\AppStyles.xaml
+
+[C:/Users/moham/source/repos/AdventureWorks.MAUI/Resources/Styles/Colors.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = AdventureWorks.MAUI.Resources.Styles.Colors.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Colors.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources\Styles\Colors.xaml
+
+[C:/Users/moham/source/repos/AdventureWorks.MAUI/Resources/Styles/Styles.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = AdventureWorks.MAUI.Resources.Styles.Styles.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Styles.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources\Styles\Styles.xaml
+
+[C:/Users/moham/source/repos/AdventureWorks.MAUI/ViewsPartial/HeaderView.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = AdventureWorks.MAUI.ViewsPartial.HeaderView.xaml
+build_metadata.AdditionalFiles.TargetPath = ViewsPartial\HeaderView.xaml
+build_metadata.AdditionalFiles.RelativePath = ViewsPartial\HeaderView.xaml
+
+[C:/Users/moham/source/repos/AdventureWorks.MAUI/Views/ColorListView.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = AdventureWorks.MAUI.Views.ColorListView.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\ColorListView.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\ColorListView.xaml
+
+[C:/Users/moham/source/repos/AdventureWorks.MAUI/Views/CustomerDetailView.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = AdventureWorks.MAUI.Views.CustomerDetailView.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\CustomerDetailView.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\CustomerDetailView.xaml
+
+[C:/Users/moham/source/repos/AdventureWorks.MAUI/Views/LoginView.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = AdventureWorks.MAUI.Views.LoginView.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\LoginView.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\LoginView.xaml
+
+[C:/Users/moham/source/repos/AdventureWorks.MAUI/Views/PhoneTypesListView.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = AdventureWorks.MAUI.Views.PhoneTypesListView.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\PhoneTypesListView.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\PhoneTypesListView.xaml
+
+[C:/Users/moham/source/repos/AdventureWorks.MAUI/Views/ProductDetailView.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = AdventureWorks.MAUI.Views.ProductDetailView.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\ProductDetailView.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\ProductDetailView.xaml
+
+[C:/Users/moham/source/repos/AdventureWorks.MAUI/Views/UserDetailView.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = AdventureWorks.MAUI.Views.UserDetailView.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\UserDetailView.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\UserDetailView.xaml
+
+[C:/Users/moham/source/repos/AdventureWorks.MAUI/Views/UserListView.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = AdventureWorks.MAUI.Views.UserListView.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\UserListView.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\UserListView.xaml

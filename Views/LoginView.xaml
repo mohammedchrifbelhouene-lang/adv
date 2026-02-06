@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:partial="clr-namespace:AdventureWorks.MAUI.ViewsPartial"
+             x:Class="AdventureWorks.MAUI.Views.LoginView"
+             Title="Login">
+
+    <Border Style="{StaticResource Border.Page}">
+        <ScrollView>
+            <Grid RowDefinitions="Auto,Auto,Auto,Auto"
+                  ColumnDefinitions="Auto,*"
+                  Style="{StaticResource Grid.Page}">
+
+                <partial:HeaderView Grid.Row="0"
+                                  Grid.ColumnSpan="2"
+                                  ViewTitle="Login"
+                                  ViewDescription="Use this screen to login to this application." />
+
+                <Label Grid.Row="1" Text="Login ID" />
+                <Entry Grid.Row="1" Grid.Column="1" Text="" />
+
+                <Label Grid.Row="2" Text="Password" />
+                <Entry Grid.Row="2" Grid.Column="1" IsPassword="True" />
+
+                <HorizontalStackLayout Grid.Row="3" Grid.Column="1" Spacing="5">
+                    <Button Text="Login" WidthRequest="80" />
+                    <Button Text="Cancel" WidthRequest="80" />
+                </HorizontalStackLayout>
+
+            </Grid>
+        </ScrollView>
+    </Border>
+
+</ContentPage>

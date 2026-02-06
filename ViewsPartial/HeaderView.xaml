@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentView xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AdventureWorks.MAUI.ViewsPartial.HeaderView"
+             x:Name="header">
+
+	<Grid BindingContext="{x:Reference header}"
+          RowDefinitions="Auto,Auto,Auto"
+          ColumnDefinitions="*">
+
+		<Label Grid.Row="0"
+               Text="{Binding ViewTitle, FallbackValue='View Title'}"
+               HorizontalOptions="Center"
+               FontSize="28"
+               FontAttributes="Bold"
+               Margin="0,0,0,10" />
+
+		<Label Grid.Row="1"
+               Grid.ColumnSpan="2"
+               Text="{Binding ViewDescription, FallbackValue='View Description'}"
+               HorizontalOptions="Center"
+               FontSize="16"
+               Margin="0,0,0,20" />
+
+		<BoxView Grid.Row="2"
+                 HeightRequest="2"
+                 Color="DarkGray"
+                 Margin="0,0,0,20" />
+
+	</Grid>
+
+</ContentView>

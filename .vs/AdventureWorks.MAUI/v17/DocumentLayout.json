@@ -1,0 +1,438 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\moham\\source\\repos\\AdventureWorks.MAUI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9534CCFF-3284-4546-A67D-052FC0725764}|AdventureWorks.MAUI.csproj|c:\\users\\moham\\source\\repos\\adventureworks.maui\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{9534CCFF-3284-4546-A67D-052FC0725764}|AdventureWorks.MAUI.csproj|solutionrelative:appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9534CCFF-3284-4546-A67D-052FC0725764}|AdventureWorks.MAUI.csproj|c:\\users\\moham\\source\\repos\\adventureworks.maui\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{9534CCFF-3284-4546-A67D-052FC0725764}|AdventureWorks.MAUI.csproj|solutionrelative:app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9534CCFF-3284-4546-A67D-052FC0725764}|AdventureWorks.MAUI.csproj|c:\\users\\moham\\source\\repos\\adventureworks.maui\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9534CCFF-3284-4546-A67D-052FC0725764}|AdventureWorks.MAUI.csproj|solutionrelative:app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9534CCFF-3284-4546-A67D-052FC0725764}|AdventureWorks.MAUI.csproj|c:\\users\\moham\\source\\repos\\adventureworks.maui\\views\\customerdetailview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9534CCFF-3284-4546-A67D-052FC0725764}|AdventureWorks.MAUI.csproj|solutionrelative:views\\customerdetailview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9534CCFF-3284-4546-A67D-052FC0725764}|AdventureWorks.MAUI.csproj|c:\\users\\moham\\source\\repos\\adventureworks.maui\\views\\customerdetailview.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{9534CCFF-3284-4546-A67D-052FC0725764}|AdventureWorks.MAUI.csproj|solutionrelative:views\\customerdetailview.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9534CCFF-3284-4546-A67D-052FC0725764}|AdventureWorks.MAUI.csproj|c:\\users\\moham\\source\\repos\\adventureworks.maui\\viewspartial\\headerview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9534CCFF-3284-4546-A67D-052FC0725764}|AdventureWorks.MAUI.csproj|solutionrelative:viewspartial\\headerview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9534CCFF-3284-4546-A67D-052FC0725764}|AdventureWorks.MAUI.csproj|c:\\users\\moham\\source\\repos\\adventureworks.maui\\viewspartial\\headerview.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{9534CCFF-3284-4546-A67D-052FC0725764}|AdventureWorks.MAUI.csproj|solutionrelative:viewspartial\\headerview.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9534CCFF-3284-4546-A67D-052FC0725764}|AdventureWorks.MAUI.csproj|c:\\users\\moham\\source\\repos\\adventureworks.maui\\views\\userlistview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9534CCFF-3284-4546-A67D-052FC0725764}|AdventureWorks.MAUI.csproj|solutionrelative:views\\userlistview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9534CCFF-3284-4546-A67D-052FC0725764}|AdventureWorks.MAUI.csproj|c:\\users\\moham\\source\\repos\\adventureworks.maui\\views\\userlistview.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{9534CCFF-3284-4546-A67D-052FC0725764}|AdventureWorks.MAUI.csproj|solutionrelative:views\\userlistview.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9534CCFF-3284-4546-A67D-052FC0725764}|AdventureWorks.MAUI.csproj|c:\\users\\moham\\source\\repos\\adventureworks.maui\\resources\\styles\\appstyles.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{9534CCFF-3284-4546-A67D-052FC0725764}|AdventureWorks.MAUI.csproj|solutionrelative:resources\\styles\\appstyles.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9534CCFF-3284-4546-A67D-052FC0725764}|AdventureWorks.MAUI.csproj|c:\\users\\moham\\source\\repos\\adventureworks.maui\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9534CCFF-3284-4546-A67D-052FC0725764}|AdventureWorks.MAUI.csproj|solutionrelative:appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9534CCFF-3284-4546-A67D-052FC0725764}|AdventureWorks.MAUI.csproj|c:\\users\\moham\\source\\repos\\adventureworks.maui\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9534CCFF-3284-4546-A67D-052FC0725764}|AdventureWorks.MAUI.csproj|solutionrelative:mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9534CCFF-3284-4546-A67D-052FC0725764}|AdventureWorks.MAUI.csproj|c:\\users\\moham\\source\\repos\\adventureworks.maui\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{9534CCFF-3284-4546-A67D-052FC0725764}|AdventureWorks.MAUI.csproj|solutionrelative:mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9534CCFF-3284-4546-A67D-052FC0725764}|AdventureWorks.MAUI.csproj|c:\\users\\moham\\source\\repos\\adventureworks.maui\\views\\phonetypeslistview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9534CCFF-3284-4546-A67D-052FC0725764}|AdventureWorks.MAUI.csproj|solutionrelative:views\\phonetypeslistview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9534CCFF-3284-4546-A67D-052FC0725764}|AdventureWorks.MAUI.csproj|c:\\users\\moham\\source\\repos\\adventureworks.maui\\views\\colorlistview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9534CCFF-3284-4546-A67D-052FC0725764}|AdventureWorks.MAUI.csproj|solutionrelative:views\\colorlistview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9534CCFF-3284-4546-A67D-052FC0725764}|AdventureWorks.MAUI.csproj|c:\\users\\moham\\source\\repos\\adventureworks.maui\\resources\\styles\\appstyles.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{9534CCFF-3284-4546-A67D-052FC0725764}|AdventureWorks.MAUI.csproj|solutionrelative:resources\\styles\\appstyles.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9534CCFF-3284-4546-A67D-052FC0725764}|AdventureWorks.MAUI.csproj|c:\\users\\moham\\source\\repos\\adventureworks.maui\\views\\productdetailview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9534CCFF-3284-4546-A67D-052FC0725764}|AdventureWorks.MAUI.csproj|solutionrelative:views\\productdetailview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9534CCFF-3284-4546-A67D-052FC0725764}|AdventureWorks.MAUI.csproj|c:\\users\\moham\\source\\repos\\adventureworks.maui\\resources\\styles\\colors.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{9534CCFF-3284-4546-A67D-052FC0725764}|AdventureWorks.MAUI.csproj|solutionrelative:resources\\styles\\colors.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9534CCFF-3284-4546-A67D-052FC0725764}|AdventureWorks.MAUI.csproj|c:\\users\\moham\\source\\repos\\adventureworks.maui\\views\\phonetypeslistview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{9534CCFF-3284-4546-A67D-052FC0725764}|AdventureWorks.MAUI.csproj|solutionrelative:views\\phonetypeslistview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9534CCFF-3284-4546-A67D-052FC0725764}|AdventureWorks.MAUI.csproj|c:\\users\\moham\\source\\repos\\adventureworks.maui\\views\\colorlistview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{9534CCFF-3284-4546-A67D-052FC0725764}|AdventureWorks.MAUI.csproj|solutionrelative:views\\colorlistview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9534CCFF-3284-4546-A67D-052FC0725764}|AdventureWorks.MAUI.csproj|c:\\users\\moham\\source\\repos\\adventureworks.maui\\views\\productdetailview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{9534CCFF-3284-4546-A67D-052FC0725764}|AdventureWorks.MAUI.csproj|solutionrelative:views\\productdetailview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9534CCFF-3284-4546-A67D-052FC0725764}|AdventureWorks.MAUI.csproj|c:\\users\\moham\\source\\repos\\adventureworks.maui\\views\\loginview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9534CCFF-3284-4546-A67D-052FC0725764}|AdventureWorks.MAUI.csproj|solutionrelative:views\\loginview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9534CCFF-3284-4546-A67D-052FC0725764}|AdventureWorks.MAUI.csproj|c:\\users\\moham\\source\\repos\\adventureworks.maui\\views\\loginview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{9534CCFF-3284-4546-A67D-052FC0725764}|AdventureWorks.MAUI.csproj|solutionrelative:views\\loginview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9534CCFF-3284-4546-A67D-052FC0725764}|AdventureWorks.MAUI.csproj|c:\\users\\moham\\source\\repos\\adventureworks.maui\\views\\userdetailview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9534CCFF-3284-4546-A67D-052FC0725764}|AdventureWorks.MAUI.csproj|solutionrelative:views\\userdetailview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9534CCFF-3284-4546-A67D-052FC0725764}|AdventureWorks.MAUI.csproj|c:\\users\\moham\\source\\repos\\adventureworks.maui\\views\\userdetailview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{9534CCFF-3284-4546-A67D-052FC0725764}|AdventureWorks.MAUI.csproj|solutionrelative:views\\userdetailview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9534CCFF-3284-4546-A67D-052FC0725764}|AdventureWorks.MAUI.csproj|c:\\users\\moham\\source\\repos\\adventureworks.maui\\resources\\styles\\styles.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{9534CCFF-3284-4546-A67D-052FC0725764}|AdventureWorks.MAUI.csproj|solutionrelative:resources\\styles\\styles.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CustomerDetailView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\moham\\source\\repos\\AdventureWorks.MAUI\\Views\\CustomerDetailView.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\CustomerDetailView.xaml.cs",
+              "ToolTip": "C:\\Users\\moham\\source\\repos\\AdventureWorks.MAUI\\Views\\CustomerDetailView.xaml.cs",
+              "RelativeToolTip": "Views\\CustomerDetailView.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T15:54:40.85Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CustomerDetailView.xaml",
+              "DocumentMoniker": "C:\\Users\\moham\\source\\repos\\AdventureWorks.MAUI\\Views\\CustomerDetailView.xaml",
+              "RelativeDocumentMoniker": "Views\\CustomerDetailView.xaml",
+              "ToolTip": "C:\\Users\\moham\\source\\repos\\AdventureWorks.MAUI\\Views\\CustomerDetailView.xaml",
+              "RelativeToolTip": "Views\\CustomerDetailView.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-25T16:07:13.239Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HeaderView.xaml",
+              "DocumentMoniker": "C:\\Users\\moham\\source\\repos\\AdventureWorks.MAUI\\ViewsPartial\\HeaderView.xaml",
+              "RelativeDocumentMoniker": "ViewsPartial\\HeaderView.xaml",
+              "ToolTip": "C:\\Users\\moham\\source\\repos\\AdventureWorks.MAUI\\ViewsPartial\\HeaderView.xaml",
+              "RelativeToolTip": "ViewsPartial\\HeaderView.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-25T16:03:22.432Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\moham\\source\\repos\\AdventureWorks.MAUI\\App.xaml",
+              "RelativeDocumentMoniker": "App.xaml",
+              "ToolTip": "C:\\Users\\moham\\source\\repos\\AdventureWorks.MAUI\\App.xaml",
+              "RelativeToolTip": "App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-25T15:37:25.974Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AppShell.xaml",
+              "DocumentMoniker": "C:\\Users\\moham\\source\\repos\\AdventureWorks.MAUI\\AppShell.xaml",
+              "RelativeDocumentMoniker": "AppShell.xaml",
+              "ToolTip": "C:\\Users\\moham\\source\\repos\\AdventureWorks.MAUI\\AppShell.xaml",
+              "RelativeToolTip": "AppShell.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-21T18:23:38.204Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UserListView.xaml",
+              "DocumentMoniker": "C:\\Users\\moham\\source\\repos\\AdventureWorks.MAUI\\Views\\UserListView.xaml",
+              "RelativeDocumentMoniker": "Views\\UserListView.xaml",
+              "ToolTip": "C:\\Users\\moham\\source\\repos\\AdventureWorks.MAUI\\Views\\UserListView.xaml",
+              "RelativeToolTip": "Views\\UserListView.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-25T16:01:01.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AppStyles.xaml",
+              "DocumentMoniker": "C:\\Users\\moham\\source\\repos\\AdventureWorks.MAUI\\Resources\\Styles\\AppStyles.xaml",
+              "RelativeDocumentMoniker": "Resources\\Styles\\AppStyles.xaml",
+              "ToolTip": "C:\\Users\\moham\\source\\repos\\AdventureWorks.MAUI\\Resources\\Styles\\AppStyles.xaml",
+              "RelativeToolTip": "Resources\\Styles\\AppStyles.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAcwAsAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-25T16:00:45.299Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\moham\\source\\repos\\AdventureWorks.MAUI\\App.xaml.cs",
+              "RelativeDocumentMoniker": "App.xaml.cs",
+              "ToolTip": "C:\\Users\\moham\\source\\repos\\AdventureWorks.MAUI\\App.xaml.cs",
+              "RelativeToolTip": "App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T15:59:56.293Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\moham\\source\\repos\\AdventureWorks.MAUI\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\moham\\source\\repos\\AdventureWorks.MAUI\\MainPage.xaml.cs",
+              "RelativeToolTip": "MainPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T17:54:29.363Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AppShell.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\moham\\source\\repos\\AdventureWorks.MAUI\\AppShell.xaml.cs",
+              "RelativeDocumentMoniker": "AppShell.xaml.cs",
+              "ToolTip": "C:\\Users\\moham\\source\\repos\\AdventureWorks.MAUI\\AppShell.xaml.cs",
+              "RelativeToolTip": "AppShell.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T15:38:41.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HeaderView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\moham\\source\\repos\\AdventureWorks.MAUI\\ViewsPartial\\HeaderView.xaml.cs",
+              "RelativeDocumentMoniker": "ViewsPartial\\HeaderView.xaml.cs",
+              "ToolTip": "C:\\Users\\moham\\source\\repos\\AdventureWorks.MAUI\\ViewsPartial\\HeaderView.xaml.cs",
+              "RelativeToolTip": "ViewsPartial\\HeaderView.xaml.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAADwvw4AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T15:51:41.539Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\moham\\source\\repos\\AdventureWorks.MAUI\\MainPage.xaml",
+              "RelativeDocumentMoniker": "MainPage.xaml",
+              "ToolTip": "C:\\Users\\moham\\source\\repos\\AdventureWorks.MAUI\\MainPage.xaml",
+              "RelativeToolTip": "MainPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-21T17:36:02.662Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UserListView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\moham\\source\\repos\\AdventureWorks.MAUI\\Views\\UserListView.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\UserListView.xaml.cs",
+              "ToolTip": "C:\\Users\\moham\\source\\repos\\AdventureWorks.MAUI\\Views\\UserListView.xaml.cs",
+              "RelativeToolTip": "Views\\UserListView.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T15:42:49.758Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PhoneTypesListView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\moham\\source\\repos\\AdventureWorks.MAUI\\Views\\PhoneTypesListView.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\PhoneTypesListView.xaml.cs",
+              "ToolTip": "C:\\Users\\moham\\source\\repos\\AdventureWorks.MAUI\\Views\\PhoneTypesListView.xaml.cs",
+              "RelativeToolTip": "Views\\PhoneTypesListView.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T15:56:06.574Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ColorListView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\moham\\source\\repos\\AdventureWorks.MAUI\\Views\\ColorListView.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\ColorListView.xaml.cs",
+              "ToolTip": "C:\\Users\\moham\\source\\repos\\AdventureWorks.MAUI\\Views\\ColorListView.xaml.cs",
+              "RelativeToolTip": "Views\\ColorListView.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T15:55:32.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AppStyles.xaml",
+              "DocumentMoniker": "C:\\Users\\moham\\source\\repos\\AdventureWorks.MAUI\\Resources\\Styles\\AppStyles.xaml",
+              "RelativeDocumentMoniker": "Resources\\Styles\\AppStyles.xaml",
+              "ToolTip": "C:\\Users\\moham\\source\\repos\\AdventureWorks.MAUI\\Resources\\Styles\\AppStyles.xaml",
+              "RelativeToolTip": "Resources\\Styles\\AppStyles.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-25T15:53:01.228Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "PhoneTypesListView.xaml",
+              "DocumentMoniker": "C:\\Users\\moham\\source\\repos\\AdventureWorks.MAUI\\Views\\PhoneTypesListView.xaml",
+              "RelativeDocumentMoniker": "Views\\PhoneTypesListView.xaml",
+              "ToolTip": "C:\\Users\\moham\\source\\repos\\AdventureWorks.MAUI\\Views\\PhoneTypesListView.xaml",
+              "RelativeToolTip": "Views\\PhoneTypesListView.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-25T15:46:47.272Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ColorListView.xaml",
+              "DocumentMoniker": "C:\\Users\\moham\\source\\repos\\AdventureWorks.MAUI\\Views\\ColorListView.xaml",
+              "RelativeDocumentMoniker": "Views\\ColorListView.xaml",
+              "ToolTip": "C:\\Users\\moham\\source\\repos\\AdventureWorks.MAUI\\Views\\ColorListView.xaml",
+              "RelativeToolTip": "Views\\ColorListView.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-25T15:46:29.324Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ProductDetailView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\moham\\source\\repos\\AdventureWorks.MAUI\\Views\\ProductDetailView.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\ProductDetailView.xaml.cs",
+              "ToolTip": "C:\\Users\\moham\\source\\repos\\AdventureWorks.MAUI\\Views\\ProductDetailView.xaml.cs",
+              "RelativeToolTip": "Views\\ProductDetailView.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T15:44:59.114Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Colors.xaml",
+              "DocumentMoniker": "C:\\Users\\moham\\source\\repos\\AdventureWorks.MAUI\\Resources\\Styles\\Colors.xaml",
+              "RelativeDocumentMoniker": "Resources\\Styles\\Colors.xaml",
+              "ToolTip": "C:\\Users\\moham\\source\\repos\\AdventureWorks.MAUI\\Resources\\Styles\\Colors.xaml",
+              "RelativeToolTip": "Resources\\Styles\\Colors.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-25T15:52:10.742Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ProductDetailView.xaml",
+              "DocumentMoniker": "C:\\Users\\moham\\source\\repos\\AdventureWorks.MAUI\\Views\\ProductDetailView.xaml",
+              "RelativeDocumentMoniker": "Views\\ProductDetailView.xaml",
+              "ToolTip": "C:\\Users\\moham\\source\\repos\\AdventureWorks.MAUI\\Views\\ProductDetailView.xaml",
+              "RelativeToolTip": "Views\\ProductDetailView.xaml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAwD8AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-25T15:44:38.64Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "LoginView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\moham\\source\\repos\\AdventureWorks.MAUI\\Views\\LoginView.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\LoginView.xaml.cs",
+              "ToolTip": "C:\\Users\\moham\\source\\repos\\AdventureWorks.MAUI\\Views\\LoginView.xaml.cs",
+              "RelativeToolTip": "Views\\LoginView.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T15:44:05.62Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "LoginView.xaml",
+              "DocumentMoniker": "C:\\Users\\moham\\source\\repos\\AdventureWorks.MAUI\\Views\\LoginView.xaml",
+              "RelativeDocumentMoniker": "Views\\LoginView.xaml",
+              "ToolTip": "C:\\Users\\moham\\source\\repos\\AdventureWorks.MAUI\\Views\\LoginView.xaml",
+              "RelativeToolTip": "Views\\LoginView.xaml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAwCEAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-25T15:43:21.83Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "UserDetailView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\moham\\source\\repos\\AdventureWorks.MAUI\\Views\\UserDetailView.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\UserDetailView.xaml.cs",
+              "ToolTip": "C:\\Users\\moham\\source\\repos\\AdventureWorks.MAUI\\Views\\UserDetailView.xaml.cs",
+              "RelativeToolTip": "Views\\UserDetailView.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T15:40:15.047Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "UserDetailView.xaml",
+              "DocumentMoniker": "C:\\Users\\moham\\source\\repos\\AdventureWorks.MAUI\\Views\\UserDetailView.xaml",
+              "RelativeDocumentMoniker": "Views\\UserDetailView.xaml",
+              "ToolTip": "C:\\Users\\moham\\source\\repos\\AdventureWorks.MAUI\\Views\\UserDetailView.xaml",
+              "RelativeToolTip": "Views\\UserDetailView.xaml",
+              "ViewState": "AgIAACwAAAAAAAAAAAAAwEQAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-25T15:39:44.776Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Styles.xaml",
+              "DocumentMoniker": "C:\\Users\\moham\\source\\repos\\AdventureWorks.MAUI\\Resources\\Styles\\Styles.xaml",
+              "RelativeDocumentMoniker": "Resources\\Styles\\Styles.xaml",
+              "ToolTip": "C:\\Users\\moham\\source\\repos\\AdventureWorks.MAUI\\Resources\\Styles\\Styles.xaml",
+              "RelativeToolTip": "Resources\\Styles\\Styles.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-21T17:37:30.08Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
